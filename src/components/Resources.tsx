@@ -64,7 +64,7 @@ export function Documentation() {
     <section className="panel">
       <PanelTitle icon={Braces} title="Source and reproducibility" />
       <div className="panel-body prose">
-        {repository && <ExternalLink href={repository}>View the GitHub repository</ExternalLink>}
+        <ExternalLink href={repository}>View the GitHub repository</ExternalLink>
         <p>The served checkpoint manifest includes model dimensions, tokenizers, recorded losses, evaluation and artifact checksums.</p>
         <a className="text-link" href={new URL('checkpoints/manifest.json', document.baseURI).href} target="_blank" rel="noreferrer">Open the checkpoint manifest</a>
       </div>

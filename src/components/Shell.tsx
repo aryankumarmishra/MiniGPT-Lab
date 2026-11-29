@@ -97,9 +97,7 @@ export function Shell({ route, status, children }: { route: Route; status: Statu
           <div className="topbar-right">
             <span className={`model-status model-status-${status}`} role="status"><i aria-hidden="true" />{statusLabel[status]}</span>
             <span className="topbar-divider repo-divider" />
-            {repository
-              ? <a className="btn btn-quiet github-link" href={repository} target="_blank" rel="noreferrer" aria-label="GitHub repository"><GitFork size={17} /> <span>GitHub</span></a>
-              : <a className="btn btn-quiet github-link" href="#/documentation" aria-label="Source and repository information" title="Source and repository information"><GitFork size={17} /> <span>Source</span></a>}
+            <a className="btn btn-quiet github-link" href={repository} target="_blank" rel="noreferrer" aria-label="GitHub repository"><GitFork size={17} /> <span>GitHub</span></a>
           </div>
         </header>
         <main id="main-content" className="main-content" tabIndex={-1}>{children}</main>

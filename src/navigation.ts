@@ -18,4 +18,4 @@ export function currentRoute(): Route {
   return routes.find((item) => item.id === route)?.id ?? 'playground'
 }
 
-export const repository = import.meta.env.VITE_REPOSITORY_URL || ''
+export const repository = import.meta.env.VITE_REPOSITORY_URL || 'https://github.com/aryankumarmishra/MiniGPT-Lab'

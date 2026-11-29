@@ -89,6 +89,9 @@ test('navigates every page and operates tokenizer, attention and training contro
   await desktopNav(page).getByRole('link', { name: 'Evaluation', exact: true }).click()
   await expect(page.getByLabel('Held-out evaluation results')).toContainText('8.404')
   await desktopNav(page).getByRole('link', { name: 'Documentation', exact: true }).click()
+  const repoUrl = process.env.VITE_REPOSITORY_URL || 'https://github.com/aryankumarmishra/MiniGPT-Lab'
+  await expect(page.getByRole('link', { name: 'GitHub repository', exact: true })).toHaveAttribute('href', repoUrl)
+  await expect(page.getByRole('link', { name: 'View the GitHub repository', exact: true })).toHaveAttribute('href', repoUrl)
   await page.getByText('Generate a continuation', { exact: true }).click()
   await expect(page.getByText(/Choose a checkpoint, edit or load a prompt/)).toBeVisible()
   await desktopNav(page).getByRole('link', { name: 'About', exact: true }).click()

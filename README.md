@@ -2,6 +2,8 @@
 
 MiniGPT Lab is a research workspace for running miniature GPT checkpoints and inspecting how they tokenize, attend, and predict. Generation runs in a browser worker. The app ships two decoder-only transformers trained with PyTorch on Tiny Shakespeare.
 
+[Open the live lab](https://minigpt-lab.candygecko256.chatgpt.site/)
+
 ![MiniGPT Lab playground on desktop](docs/screenshots/playground-desktop.png)
 
 [Mobile playground](docs/screenshots/playground-mobile.png) · [Training dashboard](docs/screenshots/training-desktop.png)
@@ -60,4 +62,4 @@ To run the browser tests against a hosted build, set `LAB_URL` to its origin. Us
 
 ## Hosting
 
-Serve `dist/` over HTTPS with its `checkpoints/` and `assets/` directories intact. The app uses hash navigation so it can run on static hosting. To expose the GitHub link in the header and documentation, set `VITE_REPOSITORY_URL` to the project’s repository URL before building. The app keeps prompts, generated output, and computations in the browser.
+Serve `dist/` over HTTPS with its `checkpoints/` and `assets/` directories intact. The app uses hash navigation so it can run on static hosting. Set `VITE_REPOSITORY_URL` before building a fork to point the header and documentation to the fork’s repository. The app keeps prompts, generated output, and computations in the browser.
